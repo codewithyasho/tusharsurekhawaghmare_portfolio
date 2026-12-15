@@ -148,6 +148,17 @@ img {
   background-color: var(--cream);
 }
 
+.intro-heading {
+  font-family: "Cinzel", serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-align: center;
+  color: var(--text-dark);
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
 .intro-text {
   text-align: center;
   font-size: 18px;
@@ -649,6 +660,12 @@ img {
     padding: 60px 0;
   }
 
+  .intro-heading {
+    font-size: 24px;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+  }
+
   .intro-text {
     font-size: 16px;
     padding: 0 10px;
@@ -767,6 +784,12 @@ img {
 
   .intro {
     padding: 50px 0;
+  }
+
+  .intro-heading {
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
   }
 
   .intro-text {
@@ -904,6 +927,11 @@ img {
 
   .section-title {
     font-size: 18px;
+  }
+
+  .intro-heading {
+    font-size: 18px;
+    letter-spacing: 1.5px;
   }
 
   .intro-text {
